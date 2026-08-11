@@ -1,0 +1,8 @@
+[
+  { "id": 1, "title": "The Last Signal", "genre": "Sci-Fi", "year": 2024, "rating": 8.2, "available": true },
+  { "id": 2, "title": "Monsoon Stories", "genre": "Drama", "year": 2023, "rating": 7.6, "available": true },
+  { "id": 3, "title": "Code Red", "genre": "Thriller", "year": 2024, "rating": 7.9, "available": false },
+  { "id": 4, "title": "Northern Lights", "genre": "Documentary", "year": 2022, "rating": 8.7, "available": true },
+  { "id": 5, "title": "Pixel Quest", "genre": "Animation", "year": 2024, "rating": 7.1, "available": true },
+  { "id": 6, "title": "The Long Weekend", "genre": "Comedy", "year": 2023, "rating": 6.9, "available": true }
+]

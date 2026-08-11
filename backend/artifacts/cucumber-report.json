@@ -1,0 +1,322 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "emi-calculator-visualisations;calculate-a-home-loan-emi-and-validate-the-pie-chart",
+        "keyword": "Scenario Outline",
+        "line": 13,
+        "name": "Calculate a home-loan EMI and validate the pie chart",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 13449599
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3777591899
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I open the EMI Calculator",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:84"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 692332999
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I select the \"Home Loan\" product",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:118"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2029276100
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I set the loan amount to \"2500000\", annual rate to \"10\", and tenure to \"10\" years",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:135"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 29392899
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the displayed EMI matches my independently calculated EMI for \"2500000\", \"10\", and \"10\"",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:157"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 53898600
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the EMI pie chart is visible with positive principal and interest values",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:202"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 344541200
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@emi",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "emi-calculator-visualisations;calculate-a-home-loan-emi-and-validate-the-pie-chart",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Calculate a home-loan EMI and validate the pie chart",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 950099
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2134056400
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "I open the EMI Calculator",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:84"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 691888899
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "I select the \"Home Loan\" product",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:118"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 1983798100
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "I set the loan amount to \"5000000\", annual rate to \"7.5\", and tenure to \"15\" years",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:135"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 7696899
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the displayed EMI matches my independently calculated EMI for \"5000000\", \"7.5\", and \"15\"",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:157"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 25051600
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "the EMI pie chart is visible with positive principal and interest values",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:202"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 294186400
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@emi",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "emi-calculator-visualisations;validate-a-personal-loan-payment-bar",
+        "keyword": "Scenario",
+        "line": 16,
+        "name": "Validate a personal-loan payment bar",
+        "steps": [
+          {
+            "result": {
+              "status": "passed",
+              "duration": 633900
+            },
+            "keyword": "Before",
+            "hidden": true
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 3057804299
+            },
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 17,
+            "name": "I open the EMI Calculator",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:84"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 683629700
+            },
+            "arguments": [],
+            "keyword": "When ",
+            "line": 18,
+            "name": "I select the \"Personal Loan\" product",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:118"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 23087950199
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "I set the personal loan sliders to amount \"1000000\", rate \"12\", and tenure \"5\"",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:235"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 2866048200
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 20,
+            "name": "I choose a future payment schedule month",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:258"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 15146699
+            },
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 21,
+            "name": "the EMI bar chart is visible and contains at least 1 bar",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:274"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 5089014100
+            },
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "a payment bar tooltip contains positive numeric values",
+            "match": {
+              "location": "tests\\steps\\emi-calculator.steps.ts:302"
+            }
+          },
+          {
+            "result": {
+              "status": "passed",
+              "duration": 267298699
+            },
+            "keyword": "After",
+            "hidden": true
+          }
+        ],
+        "tags": [
+          {
+            "name": "@emi",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "emi-calculator-visualisations",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "EMI Calculator visualisations",
+    "tags": [
+      {
+        "name": "@emi",
+        "line": 1
+      }
+    ],
+    "uri": "tests\\features\\emi-calculator.feature"
+  }
+]

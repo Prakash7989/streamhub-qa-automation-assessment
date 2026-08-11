@@ -1,0 +1,23 @@
+{
+  "name": "streamhub-qa-automation-assessment",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit",
+    "start": "tsx src/server.ts",
+    "test": "node --import tsx ./node_modules/@cucumber/cucumber/bin/cucumber-js --config cucumber.cjs",
+    "test:api": "node --import tsx ./node_modules/@cucumber/cucumber/bin/cucumber-js --config cucumber.cjs --tags @api",
+    "test:emi": "node --import tsx ./node_modules/@cucumber/cucumber/bin/cucumber-js --config cucumber.cjs --tags @emi"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^13.2.1",
+    "@playwright/test": "^1.57.0",
+    "@types/express": "^5.0.5",
+    "@types/node": "^22.10.2",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
