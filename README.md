@@ -159,6 +159,12 @@ Supports:
 
 Invalid query parameters return a clear `400` response.
 
+## B1 Frontend Evidence
+
+The B1 API is exposed through the catalog frontend, allowing the reviewer to interactively search, filter, sort and paginate the movie catalogue.
+
+![B1 Catalog API Explorer](backend/artifacts/frontend.png)
+
 ---
 
 # 5. B2 — API Automation
@@ -779,33 +785,6 @@ backend/artifacts/Execution.png
 
 ---
 
-# 20. Submission Checklist
-
-- [x] B1 API implemented
-- [x] B2 API automation implemented
-- [x] B3 EMI UI automation implemented
-- [x] B4 Scenario 1 SQL implemented
-- [x] B4 Scenario 2 SQL implemented
-- [x] Page Object Model used
-- [x] Cucumber feature/step/page separation used
-- [x] Environment configuration included
-- [x] Dynamic/resilient locators used
-- [x] Independent EMI calculation implemented
-- [x] Pie chart validation implemented
-- [x] Bar chart and tooltip validation implemented
-- [x] SQL screenshots included
-- [x] B3 live automation screenshot included
-- [x] Cucumber execution report included
-- [x] Execution logs included
-- [x] Self-healing documentation included
-- [x] AI pair-programming reflection included
-- [ ] Run one final clean test execution before pushing
-- [ ] Review repository for unnecessary files
-- [ ] Push the final repository to GitHub
-- [ ] Verify README image links render correctly on GitHub
-- [ ] Reply to the Streamhub assessment email with the GitHub repository link and final execution results
-
----
 
 ## Final Repository
 
